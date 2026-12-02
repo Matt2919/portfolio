@@ -26,7 +26,8 @@ header a:hover, footer a:hover { text-decoration: underline; }
 .identity { gap: .7rem; font-weight: 650; }
 .monogram { display: grid; place-items: center; background: var(--ink); color: var(--paper); width: 2.2rem; height: 2.2rem; font: 700 1.2rem var(--display); letter-spacing: -.07em; }
 nav, .actions { gap: clamp(1rem, 3vw, 2.5rem); }
-.intro { padding-block: clamp(3rem,6vw,5rem); }
+.intro { display: grid; grid-template-columns: 1.55fr 1fr; align-items: end; gap: 2rem; padding-block: clamp(3rem,6vw,5rem); }
+.intro-note { max-width: 27rem; margin: 0; font-size: clamp(1.12rem, 1.65vw, 1.45rem); line-height: 1.42; }
 .label, figcaption { font: 600 .81rem/1.4 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .09em; }
 .label { margin: 0; }
 .label i { display: inline-block; width: 1.65rem; height: .55rem; margin-right: .42rem; background: var(--blue); }
@@ -56,7 +57,8 @@ footer { margin-top: 3.5rem; border-top: 1px solid var(--rule); color: var(--mut
 .skip:focus { top: 1rem; }
 @media (max-width: 46rem) {
   .shell { width: 90%; }
-  article { grid-template-columns: 1fr; }
+  .intro, article { grid-template-columns: 1fr; }
+  .intro { gap: 1.75rem; }
   figure { min-height: 0; aspect-ratio: 1.75; }
   .details { padding: 1.6rem; }
   footer { margin-top: 2rem; }
