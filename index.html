@@ -1,43 +1,41 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Matthew Mazzone's portfolio">
-    <title>Matthew Mazzone</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f3">
+  <meta name="description" content="Matthew Mazzone’s project portfolio, featuring the interactive Comiket C109 hall map and circle finder.">
+  <title>Matthew Mazzone | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-
-    <header>
-        <h1>Matthew Mazzone</h1>
-        <p>Portfolio</p>
-        <nav>
-            <a href="#projects">Projects</a>
-            <a href="https://github.com/matt2919">GitHub</a>
-        </nav>
-    </header>
-
-    <main>
-        <section id="projects">
-            <h2>Projects</h2>
-
-            <article class="project">
-                <h3>C109 Interactive Map</h3>
-                <p>An interactive convention map for navigating halls,
-                   finding booths, and sharing booth locations.</p>
-                <a class="button" href="https://maz.zone/c109-map/">
-                    View Project
-                </a>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; <span id="year"></span> Matthew Mazzone</p>
-    </footer>
-
+<body id="top">
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="shell">
+    <a class="identity" href="#top" aria-label="Matthew Mazzone, back to top"><span class="monogram" aria-hidden="true">MM</span> Matthew Mazzone</a>
+    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="https://github.com/Matt2919">GitHub</a></nav>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="name">
+      <div><p class="label"><i></i> Developer portfolio</p><h1 id="name">Matthew<br>Mazzone<span>.</span></h1></div>
+      <p class="intro-note">I build interactive tools for the web. My Comiket map helps visitors find their way from one booth to the next.</p>
+    </section>
+    <section id="projects" aria-labelledby="work">
+      <h2 id="work" class="label">Selected work</h2>
+      <article>
+        <figure>
+          <img src="assets/east-halls.webp" width="1080" height="690" alt="An angled view of the C109 booth layout, with a row of booths highlighted in lime.">
+          <figcaption>Tokyo Big Sight <span>East halls 1–3</span></figcaption>
+        </figure>
+        <div class="details">
+          <p class="label">Web application</p>
+          <h3>C109<br>Interactive Map</h3>
+          <p>Explore the halls of Comiket 109. Search for circles, save favorite booths, and share locations as you move through Tokyo Big Sight.</p>
+          <div class="actions"><a class="button" href="https://maz.zone/c109-map/">Open the map</a><a class="source" href="https://github.com/Matt2919/c109-map">View source</a></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="shell"><span>© <span id="year">2026</span> Matthew Mazzone</span><a href="#top">Back to top</a></footer>
 </body>
 </html>
