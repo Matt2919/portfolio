@@ -57,8 +57,10 @@ footer { margin-top: 3.5rem; border-top: 1px solid var(--rule); color: var(--mut
 .skip:focus { top: 1rem; }
 @media (max-width: 46rem) {
   .shell { width: 90%; }
-  .intro, article { grid-template-columns: 1fr; }
-  .intro { gap: 1.75rem; }
+  article { grid-template-columns: 1fr; }
+  .intro { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; }
+  .intro h1 { font-size: clamp(3rem, 9vw, 5.5rem); }
+  .intro-note { font-size: .95rem; }
   figure { min-height: 0; aspect-ratio: 1.75; }
   .details { padding: 1.6rem; }
   footer { margin-top: 2rem; }
@@ -67,5 +69,7 @@ footer { margin-top: 3.5rem; border-top: 1px solid var(--rule); color: var(--mut
   .identity { gap: .4rem; }
   nav { gap: .65rem; }
   header { font-size: .875rem; }
-  h1 { font-size: 4.85rem; }
+  .intro { gap: .7rem; }
+  .intro h1 { font-size: 2.85rem; }
+  .intro-note { font-size: .85rem; line-height: 1.35; }
 }
